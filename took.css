@@ -1,0 +1,191 @@
+/* ===== Base Setup ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+  background: linear-gradient(5deg, #052c05, #0c3b3b);
+  color: #000;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 0; /* ⬅️ Bigger gap top & bottom */
+}
+
+/* ===== Page Title Bar ===== */
+.header-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 95%;
+  background: linear-gradient(to right, #083e3e, #0c3b3b);
+  color: #e9fbe9;
+  text-align: center;
+  padding: 18px 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  margin-bottom: 50px; /* ⬅️ Added gap below bar */
+  transition: all 0.3s ease;
+}
+
+.header-bar:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+.header-bar h1 {
+  letter-spacing: 1.5px;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+/* ===== Form Container ===== */
+.Employer_form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 480px;
+  padding: 35px;
+  border-radius: 16px;
+  background: linear-gradient(to bottom, #c1e3cd, #b3b3c8);
+  border: 2px solid #4e5151;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease-in-out;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.Employer_form:hover {
+  transform: scale(1.02);
+}
+
+/* ===== Form Title ===== */
+.Employer_form h2 {
+  font-size: 24px;
+  color: #052c05;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Inputs / Select / Textarea ===== */
+.Employer_form input,
+.Employer_form select,
+.Employer_form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #7a8989;
+  width: 95%;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.Employer_form input:focus,
+.Employer_form select:focus,
+.Employer_form textarea:focus {
+  border-color: #0c3b3b;
+  box-shadow: 0 0 6px rgba(12, 59, 59, 0.4);
+}
+
+/* ===== Buttons ===== */
+button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(to right, #2f3434, #4e5151);
+  color: #fff;
+  font-weight: 500;
+  margin: 5px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(to right, #7d7d7d, #a2a2a2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Table Section ===== */
+.table-section {
+  margin-top: 40px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+th {
+  background-color: #0c3b3b;
+  color: #fff;
+  padding: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #000;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+tr:hover {
+  background-color: #dceee0;
+  transition: 0.2s;
+}
+
+/* ===== Search Input ===== */
+#searchInput {
+  padding: 10px;
+  width: 320px;
+  border-radius: 8px;
+  border: 2px solid #7a8989;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s ease;
+  margin: 25px 0;
+}
+
+#searchInput:focus {
+  border-color: #0c3b3b;
+  box-shadow: 0 0 6px rgba(12, 59, 59, 0.4);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  .Employer_form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  table {
+    width: 95%;
+    font-size: 13px;
+  }
+
+  #searchInput {
+    width: 90%;
+  }
+
+  .header-bar h1 {
+    font-size: 22px;
+  }
+}

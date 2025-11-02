@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome | Employer Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <style>/* ===== General Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Welcome Page Styling ===== */
+.welcome-body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  font-family: 'Poppins', sans-serif;
+}
+
+.welcome-container {
+  background: white;
+  padding: 40px 60px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+  max-width: 400px;
+}
+
+.welcome-container h1 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.welcome-container p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+.enter-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.enter-btn:hover {
+  background-color: #0056b3;
+}
+</style>
+</head>
+<body class="welcome-body">
+  <div class="welcome-container">
+    <h1>Welcome to Employer Portal</h1>
+    <p>Manage and track your employee data efficiently.</p>
+    <button class="enter-btn" onclick="window.location.href='index.php'">Enter</button>
+  </div>
+</body>
+</html>

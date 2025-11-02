@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(5deg, #052c05, #0c3b3b);
+    color: white;
+    margin: 0;
+    padding: 0;
+    height: 80rem;
+}
+
+.container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 25px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 28px;
+    border-bottom: 2px solid #00aaff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input, select, button, textarea {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+select { width: 180px; }
+
+button {
+    background: #00aaff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background: #0088cc; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 13px;
+    background-color: #fff;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px; 
+    text-align: left;
+    color: black;
+}
+
+th {
+    background: #00aaff;
+    color: #fff;
+}
+
+td button {
+    padding: 4px 6px;
+    font-size: 12px;
+    margin-right: 3px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+td button:hover { opacity: 0.8; }
+
+.edit-btn { background: #28a745; color: #fff; }
+.delete-btn { background: #dc3545; color: #fff; }
